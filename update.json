@@ -1,0 +1,9 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "updateMessage": "تحديث جديد (١.٢): فهرس الأجزاء الثلاثين وخطة الختمة الذكية، البحث الفوري في آيات القرآن الكريم، ٤ أنماط للمصحف، ٤ تفاسير وميزة تكرار الآية للحفظ، أسماء الله الحسنى (٩٩ اسماً)، ٤ أصوات للأذان ومذاهب حساب المواقيت والسنن الرواتب، ومؤقت النوم والتسبيح المخصص.",
+  "forceUpdate": false,
+  "announcementBanner": "الإصدار ١.٢ متاح: فهرس ٣٠ جزءاً والختمة · البحث في الآيات · ٤ تفاسير وأنماط مصحف · أسماء الله الحسنى · السنن والأذان",
+  "dailyZikrOverride": "",
+  "apkDownloadUrl": "https://github.com/loby1900/noor-alquran-updates/releases/download/latest/noor-alquran.apk"
+}
